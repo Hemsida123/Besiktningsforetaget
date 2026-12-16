@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://besiktningsforetaget.se/sitemap.xml
